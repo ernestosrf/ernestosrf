@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ernesto Reis&#39; GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 62, Total Commits  : 3382, Total PRs: 411, Total Issues: 184, Contributed to (last year): 7</desc>
+        <desc id="descId">Total Stars Earned: 62, Total Commits  : 3393, Total PRs: 411, Total Issues: 184, Contributed to (last year): 7</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 46.410293952255195;
+        stroke-dashoffset: 46.37977505508166;
       }
     }
   
